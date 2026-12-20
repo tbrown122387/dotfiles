@@ -1,0 +1,4 @@
+alias vim='nvim'
+
+alias claude-tbrown122387='CLAUDE_CONFIG_DIR=~/.claude-tbrown122387 claude'
+alias claude-trbcap='CLAUDE_CONFIG_DIR=~/.claude-trbcap claude'

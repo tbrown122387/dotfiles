@@ -19,7 +19,10 @@ cd ~/.dotfiles
   - `nvim/` -> `~/.config/nvim/`
   - `tmux/tmux.conf` -> `~/.tmux.conf`
   - `lazygit/config.yml` -> `~/.config/lazygit/config.yml`
-  - `claude/settings.json` -> `~/.claude/settings.json`
+  - `claude/settings.json` -> `~/.claude/settings.json`, `~/.claude-tbrown122387/settings.json`,
+    `~/.claude-trbcap/settings.json` (separate `CLAUDE_CONFIG_DIR`s for running multiple
+    Claude accounts concurrently; see `bash/aliases`)
+  - `bash/aliases` -> `~/.bash_aliases`
 - Backs up any pre-existing real (non-symlink) config files to
   `~/.dotfiles-backup/<timestamp>/` before overwriting them.
 
@@ -33,6 +36,9 @@ nvim/               neovim config (Lua), lazy.nvim-managed
 tmux/tmux.conf      mouse support, vi-style pane nav/copy mode, status bar
 lazygit/config.yml  mouse support, autofetch/autorefresh
 claude/settings.json  Claude Code telemetry/data-sharing opt-outs, UI/model prefs
+                    (shared across ~/.claude, ~/.claude-tbrown122387, ~/.claude-trbcap)
+bash/aliases        shell aliases, incl. claude-tbrown122387/claude-trbcap for running
+                    two Claude accounts logged in concurrently (separate CLAUDE_CONFIG_DIR)
 install.sh          installs the tools above and symlinks the configs
 ```
 

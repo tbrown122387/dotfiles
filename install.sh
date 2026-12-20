@@ -77,6 +77,9 @@ main() {
   link "$DOTFILES_DIR/tmux/start.sh"      "$HOME/.local/bin/tmux-start"
   link "$DOTFILES_DIR/lazygit/config.yml" "$HOME/.config/lazygit/config.yml"
   link "$DOTFILES_DIR/claude/settings.json" "$HOME/.claude/settings.json"
+  link "$DOTFILES_DIR/claude/settings.json" "$HOME/.claude-tbrown122387/settings.json"
+  link "$DOTFILES_DIR/claude/settings.json" "$HOME/.claude-trbcap/settings.json"
+  link "$DOTFILES_DIR/bash/aliases"         "$HOME/.bash_aliases"
 
   echo "Done."
 }
